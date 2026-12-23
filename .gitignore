@@ -1,0 +1,38 @@
+# Compilación de Rust y binarios de Windows
+/target/
+/*.exe
+*.pdb
+*.rs.bk
+
+# Pruebas, capturas e informes locales
+/.qa/
+/output/
+/tmp/
+*.log
+*.dmp
+
+# Biblioteca y caché de Playbox si se usa PLAYBOX_DATA_DIR en el proyecto
+*.sqlite3
+*.sqlite3-*
+caratulas/
+
+# Fondos y carátulas personales que no se compilan con la aplicación
+/assets/*-fondo-hq.png
+/assets/zelda-ocarina-*.jpg
+
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+/.cargo/credentials
+/.cargo/credentials.toml
+*.pfx
+*.p12
+
+# Editores y archivos del sistema
+/.vs/
+/.vscode/
+/.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
